@@ -1,0 +1,18 @@
+/* src/components/DefinitionPopup.css */
+.definition-popup {
+  position: fixed;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  max-width: 300px;
+  z-index: 1000;
+  pointer-events: none; /* Allows interaction with elements behind the popup */
+  border-radius: 5px;
+}
+
+.definition-popup p {
+  margin: 0;
+  font-size: 0.9em;
+  color: #333;
+}
